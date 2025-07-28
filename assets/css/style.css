@@ -1,0 +1,249 @@
+/* Importer la police Inter depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* Importer la police Montserrat Extra Bold depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap');
+
+
+
+
+body {
+    font-family: 'Inter', sans-serif;}
+
+.hero-section {
+    background-image: url('/assets/img/back.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* height: 100vh; */
+    padding-bottom: -150px;
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+
+.hero-section {
+    overflow: hidden;
+    padding: 60px 0;
+}
+
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+        margin-bottom: 20px;
+}
+
+.hero-section p {
+    margin-bottom: 30px;
+}
+
+.hero-section .btn-warning {
+    background-color: #F3845E;
+    border: none;
+    color: white;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color:black;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: black;
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: #000; /* Couleur par défaut du texte */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Ajoute une transition douce */
+    border-radius: 30px;
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+    background-color: #7E57C2; /* Couleur de fond au survol */
+    color: #fff; /* Couleur du texte au survol */
+    border-radius: 30px;
+}
+
+.cta {
+    background-color: #7E57C2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.navbar-brand{
+    margin-left: 100px;
+}
+
+.img-fluid{
+    max-width: 700px;
+    height: auto;
+}
+
+.section-join-us{
+    padding-bottom: -150px;
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.section-join-us h1 {
+     font-weight: 700;
+        margin-bottom: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+  .section-join-us img {
+    width: 70%; /* ou 60%, à ajuster selon ce qui rend mieux */
+    max-width: none; /* important pour désactiver l'effet du max-width: 500px inline */
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+
+.btn-warning2 {
+    background-color: #8345B2;
+    border: none;
+    color: white;
+}
+
+.section-collect{
+    background-image: url('/assets/img/back2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.section-collect h1{
+    font-weight: 700;
+        margin-bottom: 20px;
+}
+
+
+.btn-warning3 {
+    background-color: #F3845E;
+    border: none;
+    color: white;
+}
+
+.testimonial-card {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    color: white;
+}
+.testimonial-card .author {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.testimonial-card .author img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+.testimonial-card .author .name {
+    font-weight: bold;
+}
+.testimonial-card .author .title {
+    font-size: 0.9em;
+}
+.testimonial-1 {
+    background-color: #7D3C98;
+}
+.testimonial-2 {
+    background-color: #E74C3C;
+}
+.testimonial-3 {
+    background-color: #8E44AD;
+}
+
+.temoignage h2{
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+        margin-bottom: 20px;
+}
+hr{
+    color: white;
+    background-color: white;
+}
+
+.btn-warning4 {
+    background-color: #4F9CF9;
+    border: none;
+    color: white;
+}
+
+.section-dowload{
+
+    background-color: #8E44AD;
+
+    padding-bottom: 50px;
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.section-dowload h1{
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+        margin-bottom: 20px;
+}
+
+.footer {
+    background-color: #f8f9fa;
+    padding: 40px 0;
+  }
+  .footer a {
+    color: black;
+  }
+  .footer .footer-logo img {
+    max-width: 150px;
+  }
+  .footer .footer-logo p {
+    font-size: 0.9rem;
+    color: #6c757d;
+  }
+  .footer .footer-column {
+    margin-bottom: 20px;
+  }
+  .footer .footer-bottom {
+    border-top: 1px solid #dee2e6;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #6c757d;
+  }
+  .footer .social-icons a {
+    color: #6c757d;
+    margin-right: 15px;
+    font-size: 1.2rem;
+  }
+
+  .btn-primary1 {
+    background-color: #662E91;
+    border: none;
+    color: white;
+}
+
+.footer-column h5{
+    font-family: 'Inter', sans-serif;
+    font-weight: 500px;
+}
+
