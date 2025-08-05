@@ -45,6 +45,7 @@ body {
   text-decoration: none;
   transition: all 0.3s ease;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-left: -10px;
 }
 
 .cta:hover {
@@ -203,6 +204,14 @@ section.text-center.my-5 p {
   transform: scale(1.15) translateY(-10px);
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
 }
+
+
+.section-join-us .btn-warning2 {
+  background-color: #F3845E;
+  transform: scale(1.15) translateY(-10px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
 
 .section-join-us img {
   max-width: 100%;
@@ -400,7 +409,7 @@ hr {
   transform: scale(1.2) rotate(10deg);
 }
 
-/* Footer */
+
 .footer {
   background-color: #e0dae6;
   padding: 50px 0;
@@ -417,9 +426,8 @@ hr {
   text-decoration: none;
 }
 
-.footer a:hover {
-  text-decoration: underline;
-}
+
+
 
 .footer .footer-logo img {
   max-width: 150px;
@@ -532,7 +540,64 @@ hr {
   .navbar-brand {
     margin-left: 20px;
   }
-  .temoignage h2 {
+  section.text-center.my-5 .icon {
+    justify-content: center;
+  }
+  .stat-box {
+    margin: 10px 0;
+  }
+}
+
+/* ======================================================== */
+/* STYLE DÉFINITIF POUR LE BOUTON GOOGLE PLAY DU FOOTER     */
+/* ======================================================== */
+
+/* --- Conteneur pour le positionnement --- */
+.footer-button-wrapper {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+/* --- Le bouton lui-même --- */
+.google-play-btn {
+    /* Apparence */
+    background-color: #7E57C2; /* Votre couleur violette */
+     color: white !important; /* Force le texte à rester blanc */
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    /* Alignement interne (icône + texte) */
+    display: inline-flex;
+    align-items: center;
+    gap: 12px; /* Espace entre l'icône et le texte */
+
+    /* Comportement */
+    white-space: nowrap; /* Force tout sur une seule ligne */
+    transition: transform 0.2s ease, background-color 0.2s ease;
+
+    /* LA CORRECTION POUR LE DÉCALAGE À GAUCHE */
+    margin-left: -75px; /* Annule le padding de la colonne Bootstrap pour le décaler à gauche */
+}
+
+/* --- L'icône dans le bouton --- */
+.google-play-btn img {
+    height: 26px;
+}
+
+/* --- Effet au survol et au clic --- */
+.google-play-btn:hover,
+.google-play-btn:focus,
+.google-play-btn:active {
+    background-color: #6a1b9a; /* Violet plus foncé */
+    color: white !important; /* Force le texte à rester blanc */
+    transform: scale(1.05);
+    text-decoration: none !important; /* Force l'absence de soulignement */
+}
+
+.temoignage h2 {
     font-size: 24px;
   }
   .carousel-container {
@@ -545,10 +610,497 @@ hr {
     flex: 0 0 300px;
     margin: 0 10px;
   }
-  section.text-center.my-5 .icon {
-    justify-content: center;
+ 
+
+  
+
+
+
+
+  
+/*       Section Témoignages (mode CARROUSEL)        */
+
+.temoignage {
+  padding: 60px 0;
+
+}
+
+.temoignage h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.temoignage h2::after {
+  content: '';
+  position: absolute;
+  display: block;
+  width: 50px;
+  height: 3px;
+  background:#6a1b9a ;
+  bottom: 0;
+  left: calc(50% - 25px);
+}
+
+/* Style pour les cartes de témoignage à l'intérieur du carrousel */
+.testimonial-item {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  text-align: center;
+  height: 100%;
+}
+
+.testimonial-item p {
+  font-style: normal;
+  margin: 0 0 20px 0;
+  color: #444;
+}
+
+.quote-icon-left, .quote-icon-right {
+  color: #cde1f8;
+  font-size: 26px;
+}
+
+.testimonial-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.testimonial-item h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #111;
+}
+
+.testimonial-item h4 {
+  font-size: 14px;
+  color: #999;
+}
+
+/* Style pour les flèches de navigation du carrousel */
+.carousel-control-prev, .carousel-control-next {
+    width: 5%; /* Rend les zones de clic des flèches plus discrètes */
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-size: 50%, 50%;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+/* Style pour les indicateurs (points) du carrousel */
+.carousel-indicators {
+    bottom: -40px; /* Positionne les points en dessous du carrousel */
+}
+
+.carousel-indicators li {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ddd;
+    border: none;
+}
+
+.carousel-indicators .active {
+    background-color: #007bff;
+}
+
+/* Style des points de pagination */
+.testimonial-dots {
+  text-align: center;
+}
+
+.testimonial-dots span {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background: #ddd;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.testimonial-dots span.active,
+.testimonial-dots span:hover {
+  background: #007bff;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
   }
-  .stat-box {
-    margin: 10px 0;
+  100% {
+    transform: translateX(calc(-450px * 5));
   }
 }
+
+
+
+
+.container{
+  color: #fff;
+}
+
+.row{
+  color: black;
+}
+
+
+.temoignage {
+    padding: 60px 0;
+    background: #ffffff;
+    color: #333;
+}
+
+
+.footer a:hover {
+   color: white;
+}
+.btn-slide-effect {
+  /* Style de base du bouton */
+  background-color: #8345B2; /* Couleur de fond initiale (violet) */
+  border: 2px solid #8345B2; /* Bordure de la même couleur */
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+
+  /* Préparation pour l'animation */
+  position: relative;        /* Essentiel pour positionner le pseudo-élément */
+  overflow: hidden;          /* Cache le pseudo-élément qui dépasse */
+  z-index: 1;                /* Assure que le bouton est sur un plan défini */
+  transition: color 0.4s ease-in-out; /* Transition douce pour la couleur du texte */
+  
+  /* Alignement du contenu (texte + flèche) */
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Le pseudo-élément qui va créer l'effet de remplissage */
+.btn-slide-effect::before {
+  content: "";
+  position: absolute;
+  z-index: -1; /* Se place DERRIÈRE le texte */
+  
+  background: #F3845E; /* Couleur de remplissage au survol (orange) */
+  
+  /* Dimensions et position initiale (caché à gauche) */
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: -100%; /* Totalement en dehors du bouton, à gauche */
+  
+  /* L'animation de glissement */
+  transition: all 0.4s ease-in-out;
+}
+
+/* L'état au survol de la souris */
+.btn-slide-effect:hover {
+  color: white; /* S'assure que le texte reste blanc */
+  text-decoration: none;
+}
+
+.btn-slide-effect:hover::before {
+  left: 0; /* Fait glisser le pseudo-élément pour qu'il remplisse le bouton */
+}
+/* ======================================================== */
+/* STYLE POUR LE SOULIGNEMENT ANIMÉ DES LIENS DU FOOTER */
+/* ======================================================== */
+
+.footer-column a {
+  position: relative; /* Indispensable pour positionner le pseudo-élément */
+  text-decoration: none; /* On enlève le soulignement par défaut */
+  color: black; /* S'assure que la couleur initiale est bien noire */
+  transition: color 0.3s ease; /* Transition douce pour le texte si besoin */
+}
+
+/* On prépare la ligne (le pseudo-élément ::after) */
+.footer-column a:not(.google-play-btn):hover{
+  content: ''; /* Obligatoire pour qu'un pseudo-élément s'affiche */
+  position: absolute;
+  bottom: -4px; /* Positionne la ligne un peu en dessous du texte */
+  left: 0;
+  
+  width: 100%; /* La ligne fait toute la largeur du lien */
+  height: 2px; /* L'épaisseur de la ligne */
+  background-color: black; /* La couleur de la ligne */
+
+  /* L'animation : initialement, la ligne est invisible (largeur à 0) */
+  transform: scaleX(0); 
+  transform-origin: left; /* L'animation partira de la gauche */
+  transition: transform 0.3s ease-out; /* Transition douce pour l'animation */
+}
+
+/* Quand on survole le lien (a:hover) */
+.footer-column a:hover::after {
+  transform: scaleX(1); /* La ligne s'anime pour atteindre 100% de sa largeur */
+}
+
+/* (Optionnel) Changer la couleur du texte au survol pour plus de feedback */
+.footer-column a:hover {
+  color: #5d3a9b; /* Un violet pour correspondre à votre thème */
+}
+
+
+
+/*         CACHE LA BARRE DE DÉFILEMENT GLOBALE           */
+
+
+/* Pour les navigateurs basés sur WebKit (Chrome, Safari, Edge, Opera) */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Pour Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/*       STYLE POUR LA SECTION "CONTRIBUER"      */
+
+.section-contribuer{
+  /* Ce code CSS s'applique à la <section> qui est pleine largeur par nature */
+.section-contribuer {
+  background-color: gray; /* Le fond gris clair s'étendra d'un bord à l'autre de l'écran */
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+}
+
+
+
+/* ================================================= */
+/*          STYLE CSS DU WIDGET CHATBOT              */
+/* ================================================= */
+
+:root {
+    --primary-color: #5d3a9b; /* Couleur principale violette de Becca */
+}
+
+/* 1. Style du Bouton Flottant */
+.chat-widget-opener {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.chat-widget-opener:hover {
+    transform: scale(1.1);
+}
+
+.chat-widget-opener .icon-open,
+.chat-widget-opener .icon-close {
+    color: white;
+    font-size: 28px;
+    transition: opacity 0.3s, transform 0.3s;
+    position: absolute; /* Permet de superposer les icônes */
+}
+
+.chat-widget-opener .icon-close {
+    opacity: 0;
+    transform: rotate(-90deg);
+}
+
+.chat-widget-opener.open .icon-open {
+    opacity: 0;
+    transform: rotate(90deg);
+}
+
+.chat-widget-opener.open .icon-close {
+    opacity: 1;
+    transform: rotate(0);
+}
+
+
+/* 2. Conteneur du Chat (la fenêtre) */
+.chat-container {
+    font-family: Arial, sans-serif;
+    width: 400px;
+    height: 600px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    z-index: 1000;
+    
+    /* Gère l'animation d'ouverture/fermeture */
+    transform: translateY(20px) scale(0.95);
+    opacity: 0;
+    visibility: hidden; /* Important pour l'accessibilité */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.chat-container.open {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 3. Style Interne du Chatbot (header, messages, input) */
+.chat-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.chat-header .logo { width: 50px; height: 50px; border-radius: 50%; border: 2px solid white; object-fit: cover; }
+.chat-header .header-text h2 { margin: 0; font-size: 1.2em; }
+.chat-header .header-text p { margin: 0; font-size: 0.8em; opacity: 0.8; }
+
+.chat-messages {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #f9f4ff; /* Fond légèrement violet */
+}
+
+.message { padding: 10px 15px; border-radius: 20px; max-width: 80%; word-wrap: break-word; animation: popIn 0.3s ease; }
+@keyframes popIn { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.user-message { background-color: var(--primary-color); color: white; align-self: flex-end; border-bottom-right-radius: 5px; }
+.bot-message { background-color: #ffffff; color: #333; align-self: flex-start; border-bottom-left-radius: 5px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.bot-message p { white-space: pre-line; } /* Respecte les sauts de ligne */
+.bot-message .image-gallery { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+.bot-message .image-gallery img { max-width: 48%; border-radius: 8px; }
+
+.chat-input-form { display: flex; align-items: center; padding: 12px; background-color: #f1f2f6; border-top: 1px solid #ddd; }
+#user-input { flex-grow: 1; border: none; background: #fff; border-radius: 50px; padding: 12px 20px; font-size: 1em; }
+#send-btn { background: var(--primary-color); color: white; border: none; width: 48px; height: 48px; border-radius: 50%; margin-left: 10px; cursor: pointer; font-size: 1.1em; display: flex; justify-content: center; align-items: center; }
+
+/* Indicateur "en train d'écrire" */
+.typing-indicator { display: flex; align-items: center; padding: 10px 15px; background-color: #ffffff; border-radius: 20px; align-self: flex-start; }
+.typing-indicator span { height: 8px; width: 8px; background-color: #999; border-radius: 50%; display: inline-block; margin: 0 2px; animation: bounce 1.4s infinite ease-in-out both; }
+.typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+.typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1.0); } }
+
+
+
+/* ======================================================== */
+/*                 STYLE COMPLET DU CHATBOT                 */
+/* ======================================================== */
+
+:root {
+    --primary-color: #5d3a9b;
+}
+
+/* --- 1. BOUTON FLOTTANT POUR OUVRIR/FERMER --- */
+.chat-widget-opener {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1001; /* Z-INDEX ÉLEVÉ POUR ÊTRE AU-DESSUS DE TOUT */
+    transition: transform 0.3s ease;
+}
+.chat-widget-opener:hover { transform: scale(1.1); }
+.chat-widget-opener .icon-open, .chat-widget-opener .icon-close { color: white; font-size: 28px; transition: opacity 0.3s, transform 0.3s; position: absolute; }
+.chat-widget-opener .icon-close { opacity: 0; transform: rotate(-90deg); }
+.chat-widget-opener.open .icon-open { opacity: 0; transform: rotate(90deg); }
+.chat-widget-opener.open .icon-close { opacity: 1; transform: rotate(0); }
+
+
+/* --- 2. FENÊTRE PRINCIPALE DU CHAT --- */
+.chat-container {
+    font-family: Arial, sans-serif;
+    width: 400px;
+    max-width: 90vw;
+    height: 600px;
+    max-height: 80vh;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    z-index: 1000; /* Z-INDEX ÉLEVÉ, MAIS INFÉRIEUR AU BOUTON */
+    transform: translateY(20px) scale(0.95);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.chat-container.open { transform: translateY(0) scale(1); opacity: 1; visibility: visible; }
+
+
+/* --- 3. EN-TÊTE DU CHAT --- */
+.chat-header { background-color: var(--primary-color); color: white; padding: 15px; display: flex; align-items: center; gap: 15px; flex-shrink: 0; }
+.chat-header .logo { width: 50px; height: 50px; border-radius: 50%; border: 2px solid white; object-fit: cover;background-color: white; }
+.chat-header .header-text h2 { margin: 0; font-size: 1.2em; }
+.chat-header .header-text p { margin: 0; font-size: 0.8em; opacity: 0.8; }
+
+
+/* --- 4. ZONE DES MESSAGES --- */
+.chat-messages { flex-grow: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 15px; background-color: #f0eef3; }
+.message { padding: 12px 18px; border-radius: 20px; max-width: 85%; word-wrap: break-word; animation: popIn 0.3s ease; }
+@keyframes popIn { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.user-message { background-color: var(--primary-color); color: white; align-self: flex-end; border-bottom-right-radius: 5px; }
+.bot-message { background-color: #ffffff; color: #333333; align-self: flex-start; border-bottom-left-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+.bot-message p { white-space: pre-line; margin: 0; }
+.bot-message .image-gallery { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.bot-message .image-gallery img { max-width: 100%; border-radius: 10px; height: auto; object-fit: cover; border: 1px solid #eee; }
+.typing-indicator { display: flex; align-items: center; padding: 10px 15px; background-color: #ffffff; border-radius: 20px; align-self: flex-start; }
+.typing-indicator span { height: 8px; width: 8px; background-color: #999; border-radius: 50%; display: inline-block; margin: 0 2px; animation: bounce 1.4s infinite ease-in-out both; }
+.typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+.typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1.0); } }
+
+
+/* --- 5. ZONE DU MENU DE SUGGESTIONS --- */
+.suggestion-area { position: relative; flex-shrink: 0; border-top: 1px solid #ddd; background-color: #f1f2f6; }
+.suggestion-menu-toggle { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background-color: transparent; padding: 15px; cursor: pointer; font-size: 1em; font-weight: 500; color: #555; transition: background-color 0.2s ease; }
+.suggestion-menu-toggle:hover { background-color: #e9e9e9; }
+.suggestion-menu-toggle i { color: var(--primary-color); }
+.suggestion-list { position: absolute; bottom: 100%; left: 0; right: 0; max-height: 350px; padding: 20px 15px; background-color: #ffffff; border-top: 1px solid #ddd; box-shadow: 0 -4px 20px rgba(0,0,0,0.1); border-radius: 15px 15px 0 0; opacity: 0; visibility: hidden; transform: translateY(10px); transition: all 0.3s ease; overflow-y: auto; }
+.suggestion-list.open { opacity: 1; visibility: visible; transform: translateY(0); }
+.suggestion-title { font-size: 1em; font-weight: 600; color: #333; margin-bottom: 15px; text-align: left; }
+.suggestion-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.suggestion-item { padding: 12px; border-radius: 10px; background-color: #ffffff; border: 1px solid #f0f0f0; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 8px; transition: transform 0.2s ease, box-shadow 0.2s ease; min-height: 80px; }
+.suggestion-item:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(93, 58, 155, 0.15); }
+.suggestion-item i { font-size: 1.2em; color: var(--primary-color); width: 25px; height: 25px; display: flex; align-items: center; justify-content: center; }
+.suggestion-item span { font-size: 0.9em; font-weight: 500; color: #333; }
